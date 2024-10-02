@@ -5,8 +5,9 @@ Welcome to **PC Tools Hub** – your go-to resource for essential tools to prote
 ## 🛡️ Malware Protection
 Keep your system safe from malware and other threats with these powerful tools available on our website:
 - **[Malwarebytes](https://www.malwarebytes.com)**: Detects and removes malware, ransomware, and more.
+  - **[Malwarebytes Browser Guard](https://www.malwarebytes.com/browser-guard/)**: A free extension for Chrome and Firefox that blocks malware, ads, and trackers while browsing.
 - **[Avast](https://www.avast.com)**: Comprehensive antivirus software with additional features like phishing protection and system cleanup.
-- **[Windows Defender](https://www.microsoft.com/en-us/windows/comprehensive-security)**: Free built-in solution for Windows with real-time protection.
+  - **[Avast Online Security & Privacy](https://chrome.google.com/webstore/detail/avast-online-security-priv/fdgpikaaheckgdijpfomjchjmgmclgdg)**: An extension for Chrome that blocks malicious sites, phishing attempts, and tracks your security.
 
 ## 🚫 Ad Blockers
 Browse the web without intrusive ads using these top ad-blocking tools:
