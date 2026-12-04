@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Windows-Tools-Hub](https://github.com/MarshMeadow/Windows-Tools-Hub)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🛡️ PC Tools Hub
 
 > A curated collection of trusted software to improve your **security**, **privacy**, **performance**, and **online safety** on Windows, Linux, and macOS.
